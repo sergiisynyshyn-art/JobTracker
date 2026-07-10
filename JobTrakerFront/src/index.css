@@ -1,0 +1,67 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-neutral-50 text-neutral-900;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-neutral-900 font-semibold;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2.5 rounded-lg font-medium text-white bg-primary-500 hover:bg-primary-600 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed shadow-soft hover:shadow-soft-lg;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2.5 rounded-lg font-medium text-primary-600 bg-primary-50 hover:bg-primary-100 transition-colors duration-200 shadow-soft hover:shadow-soft-lg;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2.5 rounded-lg font-medium text-red-600 hover:text-red-700 transition-colors duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 rounded-lg border border-neutral-200 bg-white text-neutral-900 placeholder-neutral-500 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200 shadow-soft;
+  }
+
+  .label-field {
+    @apply block text-sm font-medium text-neutral-700 mb-2;
+  }
+
+  .card {
+    @apply bg-white rounded-xl border border-neutral-200 shadow-soft hover:shadow-soft-lg transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply bg-white rounded-xl border border-neutral-200 shadow-soft hover:shadow-soft-lg transition-all duration-300 hover:-translate-y-1;
+  }
+
+  .status-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .status-applied {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-primary-100 text-primary-700;
+  }
+
+  .status-interview {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-700;
+  }
+
+  .status-offer {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-success-100 text-success-700;
+  }
+
+  .status-rejected {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-red-100 text-red-700;
+  }
+}
